@@ -45,6 +45,16 @@ The original OBS docks stay in the main window. These docks are independent copi
   `buildspec.json`.
 - Windows x64. Linux (X11) should also work. macOS and Wayland are untested.
 
+## Download
+
+Get the [latest release](https://github.com/thelan/obs-dock-window/releases/latest):
+
+| System | File |
+|---|---|
+| Windows x64 | `obs-dock-window-<version>-windows-x64.zip` |
+| Ubuntu 24.04 x86_64, per user | `obs-dock-window-<version>-ubuntu-24.04-x86_64-user.tar.gz` |
+| Ubuntu 24.04 x86_64, system wide | `obs-dock-window-<version>-ubuntu-24.04-x86_64-system.tar.gz` |
+
 ## Build (Windows)
 
 Detailed step-by-step guide, with a test checklist: [windows-build-instruction.md](windows-build-instruction.md).
@@ -63,7 +73,9 @@ The first configure downloads the OBS sources, obs-deps and Qt6 listed in `build
 
 Full guide (update, uninstall, troubleshooting): [INSTALL.md](INSTALL.md).
 
-Copy the content of `release\` into `C:\ProgramData\obs-studio\plugins\`:
+### Windows
+
+Close OBS. Extract the release zip (or take your own `release\` folder) and copy its content into `C:\ProgramData\obs-studio\plugins\`:
 
 ```
 C:\ProgramData\obs-studio\plugins\obs-dock-window\obs-dock-window.dll
@@ -76,6 +88,26 @@ manager). The old `bin\64bit\` location is shown as **Legacy** by OBS 32+; delet
 from an older install. OBS 31 only knows the old layout: put the DLL in `bin\64bit\` there.
 
 Restart OBS, then use **Tools → Dock Windows → New window...**.
+
+### Linux (Ubuntu 24.04 x86_64)
+
+The Linux builds are made for OBS from the official PPA (`ppa:obsproject/obs-studio`).
+Close OBS, download one of the two archives, then run the matching command.
+
+Per user (recommended):
+
+```sh
+mkdir -p ~/.config/obs-studio/plugins
+tar -xzf obs-dock-window-*-ubuntu-24.04-x86_64-user.tar.gz -C ~/.config/obs-studio/plugins
+```
+
+System wide:
+
+```sh
+sudo tar -xzf obs-dock-window-*-ubuntu-24.04-x86_64-system.tar.gz -C /
+```
+
+To uninstall a per-user install, delete `~/.config/obs-studio/plugins/obs-dock-window`.
 
 ## Layout
 
