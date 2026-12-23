@@ -1,0 +1,15 @@
+{
+    "display_name": "@PLUGIN_DISPLAY_NAME@",
+    "id": "1784d362-1ced-4a4f-adf9-3d36f16e6189",
+    "version": "@PLUGIN_VERSION@",
+    "authors": ["@PLUGIN_AUTHOR@"],
+    "name": "@CMAKE_PROJECT_NAME@",
+    "description": "Separate windows holding canvas previews, browser panels, an audio mixer and stats docks.",
+    "long_description": "Adds any number of top-level windows (Tools > Dock Windows) you can put on other monitors. Each window holds its own docks: Program / Preview / scene / source / extra canvas previews, browser panels (chat), an audio mixer and stats.",
+    "urls": {
+        "repository": "@PLUGIN_WEBSITE@",
+        "website": "@PLUGIN_WEBSITE@"
+    },
+    "has_banner": false,
+    "has_icon": false
+}
